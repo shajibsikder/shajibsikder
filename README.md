@@ -37,10 +37,14 @@ Currently handling system architecture at **Weekmotion**, optimizing core workfl
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/typescript.svg" width="48" height="48" alt="TypeScript" /><br>TypeScript</td>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/react.svg" width="48" height="48" alt="React" /><br>React</td>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/nodejs.svg" width="48" height="48" alt="NodeJS" /><br>NodeJS</td>
-  </tr>
-  <tr>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/php.svg" width="48" height="48" alt="PHP" /><br>PHP</td>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/laravel.svg" width="48" height="48" alt="Laravel" /><br>Laravel</td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/java.svg" width="48" height="48" alt="Java" /><br>Java</td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/kotlin.svg" width="48" height="48" alt="Kotlin" /><br>Kotlin</td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/androidstudio.svg" width="48" height="48" alt="Android Studio" /><br>Android Studio</td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/googleplay.svg" width="48" height="48" alt="Google Play" /><br>Google Play</td>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/mysql.svg" width="48" height="48" alt="MySQL" /><br>MySQL</td>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/mongodb.svg" width="48" height="48" alt="MongoDB" /><br>MongoDB</td>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/shajibsikder/shajibsikder/main/icons/git.svg" width="48" height="48" alt="Git" /><br>Git</td>
