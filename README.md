@@ -1,33 +1,42 @@
-### Full-Stack Systems Developer
 
-I design and build scalable backend systems, REST APIs, and web applications with a focus on performance, reliability, and maintainability.
+<h3 align="left">Full-Stack Developer | Backend Engineering</h3>
 
-Currently handling system architecture at **Weekmotion**, optimizing core workflows to safely scale data pipelines, media delivery, and micro-transactions under high concurrency.  
+I build web applications, backend services, and production systems with a focus on performance, reliability, and maintainable architecture.
 
-📊 *Reduced p95 API latency from 380ms to 220ms by restructuring MySQL composite indexes and implementing distributed Redis caching layers under peak traffic spikes.*
+My work includes SaaS platforms, marketplaces, content management systems, payment integrations, and browser-based applications. I enjoy solving practical engineering problems, improving existing systems, and building software that works reliably in production.
 
-> ⚡ *I focus on building simple, fast, and maintainable web systems that solve real-world problems.*
+Currently building and improving products at **Weekmotion**.
+
+**Engineering Highlight:** Reduced p95 API latency from 380ms to 220ms through MySQL composite index optimization and Redis caching under peak traffic.
+
+> I focus on building simple, efficient, and maintainable systems that solve real-world problems.
 
 ---
 
+### Profiles & Links
+
 <p align="left">
-  <a href="https://orcid.org/0009-0002-0393-4725" target="_blank"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" height="28" /></a>&nbsp;
   <a href="https://linkedin.com/in/shajibsikder" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" height="28" /></a>&nbsp;
+  <a href="https://github.com/shajibsikder" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="28" /></a>&nbsp;
   <a href="https://leetcode.com/u/shajibsikder/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" height="28" /></a>&nbsp;
-  <a href="https://dev.to/shajibsikder" target="_blank"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" height="28" /></a>&nbsp;
+  <a href="https://dev.to/shajibsikder" target="_blank"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" height="28" /></a>&nbsp;
+  <a href="https://orcid.org/0009-0002-0393-4725" target="_blank"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" height="28" /></a>&nbsp;
   <a href="https://www.codester.com/weekmotion/" target="_blank"><img src="https://img.shields.io/badge/Codester-FF5400?style=flat-square&logo=codersrank&logoColor=white" height="28" /></a>&nbsp;
   <a href="https://weekmotion.com/service" target="_blank"><img src="https://img.shields.io/badge/Weekmotion-FF5400?style=flat-square&logo=firefox&logoColor=white" height="28" /></a>&nbsp;
   <a href="https://wikigenius.org/wiki/Md_Shajib_Sikder" target="_blank"><img src="https://img.shields.io/badge/Wiki-410099?style=flat-square&logo=wikipedia&logoColor=white" height="28" /></a>&nbsp;
+  <a href="mailto:im.mdshajib@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" height="28" /></a>
+</p>
+
+<p align="left">
   <a href="https://www.youtube.com/@jagatbarta" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" height="28" /></a>&nbsp;
   <a href="https://facebook.com/shajibno1" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" height="28" /></a>&nbsp;
   <a href="https://instagram.com/shajibno1" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" height="28" /></a>&nbsp;
-  <a href="https://www.pinterest.com/shajibsikder1/" target="_blank"><img src="https://img.shields.io/badge/Pinterest-BD081C?style=flat-square&logo=pinterest&logoColor=white" height="28" /></a>&nbsp;
-  <a href="mailto:im.mdshajib@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" height="28" /></a>
+  <a href="https://www.pinterest.com/shajibsikder1/" target="_blank"><img src="https://img.shields.io/badge/Pinterest-BD081C?style=flat-square&logo=pinterest&logoColor=white" height="28" /></a>
 </p>
 
 ---
 
-<b> 🛠️ Favorite Tools & Technologies </b>
+### Technologies
 
 <table>
   <tr>
@@ -54,52 +63,68 @@ Currently handling system architecture at **Weekmotion**, optimizing core workfl
 
 ---
 
-<details>
-  <summary><b>🏗️ Production Systems & Backend Engineering</b></summary>
+### Projects
 
-> Selected production systems I’ve designed, developed, optimized, and deployed across web platforms, marketplaces, CMSs, and backend services.
+<details open>
+  <summary><b>Featured Projects</b></summary>
 
 | Project | Engineering Focus | Link |
 | :--- | :--- | :---: |
-| 🎬 **Weekmotion** | Built a modular media backend with sequential chunk uploads and Redis-backed asynchronous queues, reducing web-server process blocking spikes from ~45% to <15%. | [Visit](https://weekmotion.com/) |
-| 🧩 **Tabvora** | Built a privacy-first, local-first Manifest V3 Chrome extension with local storage, workspace grouping, and session crash recovery without telemetry. | [Install](https://chromewebstore.google.com/detail/tabvora-smart-tab-session/ibejmhkigcbnfnobfkeebfnpodlpgjab) |
-| 📰 **Articla** | Developed an article monetization CMS with multi-layer caching, dynamic FAQ schema, and country-specific CPM payout rules. | [View](https://www.codester.com/items/71007/articla-paid-article-submission-and-revenue?ref=weekmotion) |
-| 💼 **Quidustry** | Developed a microjob marketplace with multi-gateway wallet architecture, automated proof verification, and referral management. | [Visit](https://quidustry.com/) |
-| 📰 **Jagatbarta** | Optimized a multi-tenant CMS and increased Redis cache hit rate on core article endpoints from ~65% to ~92%, reducing database and disk I/O pressure. | [Visit](https://jagatbarta.com/) |
-| 🏥 **All Doctors** | Implemented database transactions, row-level locking, and `SELECT FOR UPDATE` to prevent concurrent booking conflicts. | [Visit](https://alldoctorskhulna.com/) |
-| 📰 **Chattal Beat** | Engineered a news publishing CMS with multi-user editorial workflows, content management, and advertisement integration. | [Visit](https://chattalbeat.com/) |
-| 🏫 **Aiorpara School** | Developed a secure .edu.bd school portal with structured academic notice archives, multi-tier teacher authentication, and responsive media galleries. | [Visit](https://aiorparahighschool.edu.bd/) |
-| 📦 **Microloop** | Developed a freelance marketplace with stateless token-based authentication, digital license validation, and scalable checkout workflows. | [View](https://www.codester.com/items/63796/microloop-micro-job-and-freelance-platform) |
-| 💻 **ARCreative** | Optimized background jobs and heavy asset-processing workflows to reduce server-side execution overhead. | [Visit](https://arcreativetechnology.com/) |
-| 💻 **DBN IT** | Optimized request handling and database access patterns, reducing unnecessary eager-loaded data and improving backend throughput. | [Visit](https://www.dbnit.com/) |
-| 📰 **DBN News** | Implemented multi-tier caching to handle traffic spikes while reducing database connection pressure. | [Visit](https://dbnnews.com/) |
-| 📰 **Doyel24** | Implemented relational data caching strategies to reduce database load on read-heavy real-time operations. | [Visit](https://doyel24.com/) |
-| 📰 **Tribune** | Developed backend workflows optimized for low infrastructure overhead and efficient server-side content delivery. | [Visit](https://primetribune.net/) |
-| 🏫 **School** | Developed a responsive educational CMS with structured content management and optimized page delivery. | [Visit](http://chowbariamalshirahighschool.edu.bd/) |
-| 🤝 **Service Partner** | Built a service marketplace with role-based access control, order workflows, and optimized backend request processing. | [Visit](https://servicepartner.online/) |
-| 💼 **JobClickBD** | Built a localized micro-task marketplace with bKash/Nagad integration, proof validation, and referral workflows. | [Visit](https://jobclickbd.fun/) |
-| 🏫 **Sadapur School** | Engineered a government-standard .edu.bd educational CMS with digital notice boards, role-based staff authentication, and optimized asset delivery. | [Visit](https://sadapurkharibarihighschool.edu.bd/) |
-| 🏫 **Aiorpara** | Developed an educational portal with academic notice management, teacher authentication, and responsive media galleries. | [Visit](https://aiorparahighschool.edu.bd/) |
-| 🛡️ **SecurityZone** | Built an e-commerce platform with order management, payment integration, and automated courier workflows. | [Visit](https://securityzonebd.com/) |
-| 📰 **Lalmonir Kantho** | Developed a digital news platform with structured content publishing, category management, and responsive delivery. | [Visit](https://lalmonirkantho.online/) |
+| **Tabvora** | Privacy-focused Manifest V3 Chrome extension with local storage, workspace grouping, and session recovery. | [Visit](https://chromewebstore.google.com/detail/tabvora-smart-tab-session/ibejmhkigcbnfnobfkeebfnpodlpgjab) |
+| **Weekmotion** | Media platform backend, sequential chunk uploads, and Redis-backed asynchronous processing. | [Visit](https://weekmotion.com/) |
+| **Quidustry** | Microjob marketplace with multi-gateway wallet, proof verification, and referral workflows. | [Visit](https://quidustry.com/) |
+| **Articla** | Article monetization CMS with caching, structured FAQ data, and country-specific CPM rules. | [View](https://www.codester.com/items/71007/articla-paid-article-submission-and-revenue?ref=weekmotion) |
+| **Jagatbarta** | Multi-tenant CMS with Redis caching and optimized article delivery. | [Visit](https://jagatbarta.com/) |
+| **All Doctors** | Booking workflows using database transactions and row-level locking to prevent conflicts. | [Visit](https://alldoctorskhulna.com/) |
+| **Microloop** | Freelance marketplace with token-based authentication, license validation, and checkout workflows. | [View](https://www.codester.com/items/63796/micro-job-and-freelance-platform) |
+| **JobClickBD** | Microtask marketplace with bKash/Nagad payments, proof validation, and referral workflows. | [Visit](https://jobclickbd.fun/) |
+
+</details>
+
+<details>
+  <summary><b>Additional Projects</b></summary>
+
+| Project | Engineering Focus | Link |
+| :--- | :--- | :---: |
+| **Chattal Beat** | News publishing CMS with editorial workflows and advertisement integration. | [Visit](https://chattalbeat.com/) |
+| **Aiorpara School** | School portal with academic notices, teacher authentication, and media galleries. | [Visit](https://aiorparahighschool.edu.bd/) |
+| **ARCreative** | Background jobs and heavy asset-processing workflows. | [Visit](https://arcreativetechnology.com/) |
+| **DBN IT** | Backend request handling and database access optimization. | [Visit](https://www.dbnit.com/) |
+| **DBN News** | Multi-tier caching and optimized content delivery. | [Visit](https://dbnnews.com/) |
+| **Doyel24** | Relational data caching for read-heavy operations. | [Visit](https://doyel24.com/) |
+| **Tribune** | Backend workflows and server-side content delivery. | [Visit](https://primetribune.net/) |
+| **Chowbari Amalshira School** | Educational CMS and structured content management. | [Visit](http://chowbariamalshirahighschool.edu.bd/) |
+| **Service Partner** | Service marketplace with role-based access control and order workflows. | [Visit](https://servicepartner.online/) |
+| **Sadapur School** | Educational CMS with notice boards, staff authentication, and asset delivery. | [Visit](https://sadapurkharibarihighschool.edu.bd/) |
+| **SecurityZone** | E-commerce workflows, order management, payment integration, and courier processing. | [Visit](https://securityzonebd.com/) |
+| **Lalmonir Kantho** | Digital news platform with structured publishing and category management. | [Visit](https://lalmonirkantho.online/) |
 
 </details>
 
 ---
 
-<b> 📊 GitHub Profile Analytics </b>
+### Engineering Focus
+
+- **Backend Development:** REST APIs, authentication, server-side workflows, and application architecture.
+- **Database Engineering:** MySQL schema design, indexing, query optimization, transactions, and data integrity.
+- **Performance Optimization:** Redis caching, request optimization, and efficient database access.
+- **Asynchronous Processing:** Queue-based jobs, background tasks, and workload separation.
+- **Payment Systems:** Payment gateway integration, wallet workflows, and transaction handling.
+- **Application Security:** Access control, input validation, and secure application workflows.
+- **Deployment & Infrastructure:** Production hosting, server configuration, and Cloudflare services.
+
+---
+
+### GitHub Activity
 
 <p align="center">
   <a href="https://github.com/shajibsikder">
-    <img src="https://streak-stats.demolab.com/?user=shajibsikder&theme=dark&background=1F222E&border=1F222E&stroke=F8D866&ring=F8D866&fire=F85D7F&currStreakNum=FFFFFF&currStreakLabel=F85D7F&sideNums=FFFFFF&sideLabels=F8D866" width="100%" alt="GitHub Analytics" />
+    <img src="https://streak-stats.demolab.com/?user=shajibsikder&theme=dark&background=1F222E&border=1F222E&stroke=F8D866&ring=F8D866&fire=F85D7F&currStreakNum=FFFFFF&currStreakLabel=F85D7F&sideNums=FFFFFF&sideLabels=F8D866" width="100%" alt="GitHub Contribution Streak" />
   </a>
 </p>
 
 ---
 
-<b> 📋 Architectural Focus </b>
-- **Performance Engineering:** Advanced MySQL index design, raw query optimization, and profiling slow transactional pathways.
-- **Asynchronous Task Processing:** Decoupling high-overhead tasks, notification triggers, and metrics aggregation utilizing Redis queues.
-- **System Architecture:** Building clean, resilient RESTful API specifications with strict type handling and stateless architecture models.
-- **Maintainable Infrastructures:** Writing multi-stage production Docker configurations and orchestrating reliable Nginx reverse-proxies.
-- **Data Consistency Optimization:** Managing race conditions, deadlocks, and relational integrity layers in high-concurrency SaaS applications.
+<p align="center">
+  <i>Building practical solutions. Learning through real-world engineering.</i>
+</p>
