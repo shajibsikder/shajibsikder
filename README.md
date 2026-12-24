@@ -58,14 +58,14 @@ My work spans SaaS platforms, marketplaces, content management systems, payment 
 
 | Project | Engineering Focus | Link |
 | :--- | :--- | :---: |
-| **Tabvora** | Privacy-focused Manifest V3 Chrome extension with local storage, workspace grouping, and session recovery. | [Visit](https://chromewebstore.google.com/detail/tabvora-smart-tab-session/ibejmhkigcbnfnobfkeebfnpodlpgjab) |
+| **Tabvora** | Privacy-focused Manifest V3 extension with workspace management and session recovery. | [Visit](https://chromewebstore.google.com/detail/tabvora-smart-tab-session/ibejmhkigcbnfnobfkeebfnpodlpgjab) |
 | **Weekmotion** | Media platform backend, sequential chunk uploads, and Redis-backed asynchronous processing. | [Visit](https://weekmotion.com/) |
 | **Quidustry** | Microjob marketplace with multi-gateway wallet, proof verification, and referral workflows. | [Visit](https://quidustry.com/) |
 | **Articla** | Article monetization CMS with caching, structured FAQ data, and country-specific CPM rules. | [View](https://www.codester.com/items/71007/articla-paid-article-submission-and-revenue?ref=weekmotion) |
 | **Jagatbarta** | Multi-tenant CMS with Redis caching and optimized article delivery. | [Visit](https://jagatbarta.com/) |
 | **All Doctors** | Booking workflows using database transactions and row-level locking to prevent conflicts. | [Visit](https://alldoctorskhulna.com/) |
 | **Microloop** | Freelance marketplace with token-based authentication, license validation, and checkout workflows. | [View](https://www.codester.com/items/63796/micro-job-and-freelance-platform) |
-| **JobClickBD** | Microtask marketplace with bKash/Nagad payments, proof validation, and referral workflows. | [Visit](https://jobclickbd.fun/) |
+| **Chattal Beat** | News publishing CMS with editorial workflows and advertisement integration. | [Visit](https://chattalbeat.com/) |
 
 
 
@@ -74,17 +74,17 @@ My work spans SaaS platforms, marketplaces, content management systems, payment 
 
 | Project | Engineering Focus | Link |
 | :--- | :--- | :---: |
-| **Chattal Beat** | News publishing CMS with editorial workflows and advertisement integration. | [Visit](https://chattalbeat.com/) |
-| **Aiorpara School** | School portal with academic notices, teacher authentication, and media galleries. | [Visit](https://aiorparahighschool.edu.bd/) |
-| **ARCreative** | Background jobs and heavy asset-processing workflows. | [Visit](https://arcreativetechnology.com/) |
-| **DBN IT** | Backend request handling and database access optimization. | [Visit](https://www.dbnit.com/) |
-| **DBN News** | Multi-tier caching and optimized content delivery. | [Visit](https://dbnnews.com/) |
-| **Doyel24** | Relational data caching for read-heavy operations. | [Visit](https://doyel24.com/) |
 | **Tribune** | Backend workflows and server-side content delivery. | [Visit](https://primetribune.net/) |
 | **Chowbari Amalshira School** | Educational CMS and structured content management. | [Visit](http://chowbariamalshirahighschool.edu.bd/) |
 | **Service Partner** | Service marketplace with role-based access control and order workflows. | [Visit](https://servicepartner.online/) |
 | **Sadapur School** | Educational CMS with notice boards, staff authentication, and asset delivery. | [Visit](https://sadapurkharibarihighschool.edu.bd/) |
 | **SecurityZone** | E-commerce workflows, order management, payment integration, and courier processing. | [Visit](https://securityzonebd.com/) |
+| **JobClickBD** | Microtask marketplace with bKash/Nagad payments, proof validation, and referral workflows. | [Visit](https://jobclickbd.fun/) |
+| **Aiorpara School** | School portal with academic notices, teacher authentication, and media galleries. | [Visit](https://aiorparahighschool.edu.bd/) |
+| **ARCreative** | Background jobs and heavy asset-processing workflows. | [Visit](https://arcreativetechnology.com/) |
+| **DBN IT** | Backend request handling and database access optimization. | [Visit](https://www.dbnit.com/) |
+| **DBN News** | Multi-tier caching and optimized content delivery. | [Visit](https://dbnnews.com/) |
+| **Doyel24** | Relational data caching for read-heavy operations. | [Visit](https://doyel24.com/) |
 | **Lalmonir Kantho** | Digital news platform with structured publishing and category management. | [Visit](https://lalmonirkantho.online/) |
 
 </details>
