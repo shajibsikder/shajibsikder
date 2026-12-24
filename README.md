@@ -3,15 +3,14 @@
 
 I build web applications, backend services, and production systems with a focus on performance, reliability, and maintainable architecture.
 
-My work includes SaaS platforms, marketplaces, content management systems, payment integrations, and browser-based applications. I enjoy solving practical engineering problems, improving existing systems, and building software that works reliably in production.
+My work spans SaaS platforms, marketplaces, content management systems, payment integrations, and browser-based applications. I enjoy solving practical engineering problems, optimizing existing systems, and building software that works reliably in production.
 
-Currently building and improving products at **Weekmotion**.
-
-**Engineering Highlight:** Reduced p95 API latency from 380ms to 220ms through MySQL composite index optimization and Redis caching under peak traffic.
+**Engineering Highlight:** Improved p95 API latency from 380ms to 220ms through MySQL composite indexing and Redis caching under peak traffic.
 
 > I focus on building simple, efficient, and maintainable systems that solve real-world problems.
 
 ---
+
 
 ### Profiles & Links
 
@@ -20,18 +19,8 @@ Currently building and improving products at **Weekmotion**.
   <a href="https://github.com/shajibsikder" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="28" /></a>&nbsp;
   <a href="https://leetcode.com/u/shajibsikder/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" height="28" /></a>&nbsp;
   <a href="https://dev.to/shajibsikder" target="_blank"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" height="28" /></a>&nbsp;
-  <a href="https://orcid.org/0009-0002-0393-4725" target="_blank"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" height="28" /></a>&nbsp;
   <a href="https://www.codester.com/weekmotion/" target="_blank"><img src="https://img.shields.io/badge/Codester-FF5400?style=flat-square&logo=codersrank&logoColor=white" height="28" /></a>&nbsp;
-  <a href="https://weekmotion.com/service" target="_blank"><img src="https://img.shields.io/badge/Weekmotion-FF5400?style=flat-square&logo=firefox&logoColor=white" height="28" /></a>&nbsp;
-  <a href="https://wikigenius.org/wiki/Md_Shajib_Sikder" target="_blank"><img src="https://img.shields.io/badge/Wiki-410099?style=flat-square&logo=wikipedia&logoColor=white" height="28" /></a>&nbsp;
   <a href="mailto:im.mdshajib@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" height="28" /></a>
-</p>
-
-<p align="left">
-  <a href="https://www.youtube.com/@jagatbarta" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" height="28" /></a>&nbsp;
-  <a href="https://facebook.com/shajibno1" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" height="28" /></a>&nbsp;
-  <a href="https://instagram.com/shajibno1" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" height="28" /></a>&nbsp;
-  <a href="https://www.pinterest.com/shajibsikder1/" target="_blank"><img src="https://img.shields.io/badge/Pinterest-BD081C?style=flat-square&logo=pinterest&logoColor=white" height="28" /></a>
 </p>
 
 ---
@@ -63,10 +52,9 @@ Currently building and improving products at **Weekmotion**.
 
 ---
 
-### Projects
+### Featured Projects
 
-<details open>
-  <summary><b>Featured Projects</b></summary>
+
 
 | Project | Engineering Focus | Link |
 | :--- | :--- | :---: |
@@ -79,7 +67,7 @@ Currently building and improving products at **Weekmotion**.
 | **Microloop** | Freelance marketplace with token-based authentication, license validation, and checkout workflows. | [View](https://www.codester.com/items/63796/micro-job-and-freelance-platform) |
 | **JobClickBD** | Microtask marketplace with bKash/Nagad payments, proof validation, and referral workflows. | [Visit](https://jobclickbd.fun/) |
 
-</details>
+
 
 <details>
   <summary><b>Additional Projects</b></summary>
@@ -125,6 +113,4 @@ Currently building and improving products at **Weekmotion**.
 
 ---
 
-<p align="center">
-  <i>Building practical solutions. Learning through real-world engineering.</i>
-</p>
+
