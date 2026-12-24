@@ -1,16 +1,11 @@
 
 <h3 align="left">Full-Stack Developer | Backend Engineering</h3>
 
-I build web applications, backend services, and production systems with a focus on performance, reliability, and maintainable architecture.
-
-My work spans SaaS platforms, marketplaces, content management systems, payment integrations, and browser-based applications. I enjoy solving practical engineering problems, optimizing existing systems, and building software that works reliably in production.
+I build web applications, backend services, and production systems with a focus on performance, reliability, and maintainable architecture. My work spans SaaS platforms, marketplaces, content management systems, payment integrations, and browser-based applications.
 
 **Engineering Highlight:** Improved p95 API latency from 380ms to 220ms through MySQL composite indexing and Redis caching under peak traffic.
 
-> I focus on building simple, efficient, and maintainable systems that solve real-world problems.
-
 ---
-
 
 ### Profiles & Links
 
@@ -54,8 +49,6 @@ My work spans SaaS platforms, marketplaces, content management systems, payment 
 
 ### Featured Projects
 
-
-
 | Project | Engineering Focus | Link |
 | :--- | :--- | :---: |
 | **Tabvora** | Privacy-focused Manifest V3 extension with workspace management and session recovery. | [Visit](https://chromewebstore.google.com/detail/tabvora-smart-tab-session/ibejmhkigcbnfnobfkeebfnpodlpgjab) |
@@ -66,8 +59,6 @@ My work spans SaaS platforms, marketplaces, content management systems, payment 
 | **All Doctors** | Booking workflows using database transactions and row-level locking to prevent conflicts. | [Visit](https://alldoctorskhulna.com/) |
 | **Microloop** | Freelance marketplace with token-based authentication, license validation, and checkout workflows. | [View](https://www.codester.com/items/63796/micro-job-and-freelance-platform) |
 | **Chattal Beat** | News publishing CMS with editorial workflows and advertisement integration. | [Visit](https://chattalbeat.com/) |
-
-
 
 <details>
   <summary><b>Additional Projects</b></summary>
@@ -91,18 +82,6 @@ My work spans SaaS platforms, marketplaces, content management systems, payment 
 
 ---
 
-### Engineering Focus
-
-- **Backend Development:** REST APIs, authentication, server-side workflows, and application architecture.
-- **Database Engineering:** MySQL schema design, indexing, query optimization, transactions, and data integrity.
-- **Performance Optimization:** Redis caching, request optimization, and efficient database access.
-- **Asynchronous Processing:** Queue-based jobs, background tasks, and workload separation.
-- **Payment Systems:** Payment gateway integration, wallet workflows, and transaction handling.
-- **Application Security:** Access control, input validation, and secure application workflows.
-- **Deployment & Infrastructure:** Production hosting, server configuration, and Cloudflare services.
-
----
-
 ### GitHub Activity
 
 <p align="center">
@@ -110,7 +89,3 @@ My work spans SaaS platforms, marketplaces, content management systems, payment 
     <img src="https://streak-stats.demolab.com/?user=shajibsikder&theme=dark&background=1F222E&border=1F222E&stroke=F8D866&ring=F8D866&fire=F85D7F&currStreakNum=FFFFFF&currStreakLabel=F85D7F&sideNums=FFFFFF&sideLabels=F8D866" width="100%" alt="GitHub Contribution Streak" />
   </a>
 </p>
-
----
-
-
